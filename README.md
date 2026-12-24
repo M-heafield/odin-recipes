@@ -21,7 +21,7 @@ Throughout the project's development, new features and technologies will be adde
 The project proposal page can be accessed <a href="https://www.theodinproject.com/lessons/foundations-recipes" target="_blank" rel="noreferrer">here.</a>
 
 <h2>Access</h2>
- Check out the website: <a href="https://m-heafield.github.io/odin-recipes/" target="_blank" rel="noreferrer">https://sophiafsilva.github.io/odin-recipes</a>
+ Check out the website: <a href="https://m-heafield.github.io/odin-recipes/" target="_blank" rel="noreferrer">https://m-heafield.github.io/odin-recipes/</a>
 
 <h2>Technologies</h2>
 
